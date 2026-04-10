@@ -166,7 +166,56 @@ if (yearEl) {
 
 
 /* ============================================================
-   7. HOVER EN TARJETAS — Efecto sutil de profundidad con mouse
+   7. FAQ ACCORDION
+   ============================================================ */
+const faqItems = document.querySelectorAll('.faq-item');
+
+faqItems.forEach((item) => {
+  const btn = item.querySelector('.faq-question');
+  if (!btn) return;
+
+  btn.addEventListener('click', () => {
+    const isOpen = item.classList.contains('open');
+    // Cerrar todos
+    faqItems.forEach((i) => i.classList.remove('open'));
+    // Abrir el clickeado si estaba cerrado
+    if (!isOpen) item.classList.add('open');
+  });
+});
+
+/* ============================================================
+   8. NAV DROPDOWN — clic en móvil / teclado
+   ============================================================ */
+const dropdownTriggers = document.querySelectorAll('.nav-dropdown-trigger');
+
+dropdownTriggers.forEach((trigger) => {
+  const parent = trigger.closest('.nav-item-dropdown');
+
+  trigger.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const isOpen = parent.classList.contains('open');
+    // Cerrar todos los dropdowns
+    document.querySelectorAll('.nav-item-dropdown').forEach((d) => d.classList.remove('open'));
+    if (!isOpen) {
+      parent.classList.add('open');
+      trigger.setAttribute('aria-expanded', 'true');
+    } else {
+      trigger.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
+
+// Cerrar dropdown al clicar fuera
+document.addEventListener('click', () => {
+  document.querySelectorAll('.nav-item-dropdown').forEach((d) => {
+    d.classList.remove('open');
+    const t = d.querySelector('.nav-dropdown-trigger');
+    if (t) t.setAttribute('aria-expanded', 'false');
+  });
+});
+
+/* ============================================================
+   9. HOVER EN TARJETAS — Efecto sutil de profundidad con mouse
    (Opcional: tilt suave en desktop)
    ============================================================ */
 const cards = document.querySelectorAll('.card');

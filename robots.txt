@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://web-dra-eugenia-rozados.vercel.app/sitemap.xml
