@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Blog de Medicina Estética | Dra. Eugenia Rozados — Santa Cruz de la Sierra</title>
+  <meta name="description" content="Artículos sobre medicina estética y regenerativa: botox, PDRN de salmón, PRP, mesoterapia, alopecia y más. Escrito por la Dra. Eugenia Rozados, especialista en Santa Cruz de la Sierra, Bolivia." />
+  <meta name="keywords" content="blog medicina estética Bolivia, PDRN salmón qué es, botox preventivo edad, PRP capilar alopecia, mesoterapia corporal resultados, armonización facial ácido hialurónico" />
+  <link rel="canonical" href="https://web-dra-eugenia-rozados.vercel.app/blog" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Blog de Medicina Estética — Dra. Eugenia Rozados" />
+  <meta property="og:description" content="Artículos educativos sobre tratamientos estéticos: botox, PRP, PDRN de salmón, alopecia y más. Santa Cruz de la Sierra, Bolivia." />
+  <meta property="og:image" content="https://web-dra-eugenia-rozados.vercel.app/foto-dra-eugenia.png" />
+
+  <!-- JSON-LD Blog -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Blog",
+    "name": "Blog de Medicina Estética — Dra. Eugenia Rozados",
+    "url": "https://web-dra-eugenia-rozados.vercel.app/blog",
+    "description": "Artículos educativos sobre tratamientos de medicina estética y regenerativa en Santa Cruz de la Sierra, Bolivia.",
+    "author": {
+      "@type": "Physician",
+      "name": "Dra. Eugenia Rozados",
+      "url": "https://web-dra-eugenia-rozados.vercel.app"
+    },
+    "blogPost": [
+      {
+        "@type": "BlogPosting",
+        "headline": "¿Qué es el PDRN de salmón? El tratamiento de ADN que está revolucionando la estética",
+        "datePublished": "2026-04-01",
+        "author": {"@type": "Physician", "name": "Dra. Eugenia Rozados"},
+        "keywords": "PDRN salmón, ácido polinucleótido, regeneración celular"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "Botox preventivo: ¿a partir de qué edad conviene comenzar?",
+        "datePublished": "2026-03-20",
+        "author": {"@type": "Physician", "name": "Dra. Eugenia Rozados"},
+        "keywords": "botox preventivo, toxina botulínica, arrugas"
+      },
+      {
+        "@type": "BlogPosting",
+        "headline": "PRP capilar vs. Exosomas: ¿cuál funciona mejor para la alopecia?",
+        "datePublished": "2026-03-10",
+        "author": {"@type": "Physician", "name": "Dra. Eugenia Rozados"},
+        "keywords": "PRP capilar, exosomas capilares, alopecia androgenética"
+      }
+    ]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-monogram">ER</span>
+        <div class="logo-text">
+          <span class="logo-name">Dra. Eugenia Rozados</span>
+          <span class="logo-specialty">Medicina Estética y Regenerativa</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="index.html#sobre-mi" class="nav-link">Sobre mí</a></li>
+        <li class="nav-item-dropdown">
+          <button class="nav-link nav-dropdown-trigger" aria-expanded="false" aria-haspopup="true">
+            Tratamientos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="nav-dropdown">
+            <li class="nav-dropdown-header">Especialidades</li>
+            <li><a href="faciales.html" class="nav-dropdown-link">Faciales</a></li>
+            <li><a href="capilares.html" class="nav-dropdown-link">Capilares</a></li>
+            <li><a href="corporales.html" class="nav-dropdown-link">Corporales</a></li>
+          </ul>
+        </li>
+        <li><a href="blog.html" class="nav-link active">Blog</a></li>
+        <li><a href="index.html#contacto" class="nav-link">Contacto</a></li>
+        <li><a href="https://calendly.com/draeugeniarozados/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-nav">Agendar cita</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
+        <span class="hamburger-line"></span><span class="hamburger-line"></span><span class="hamburger-line"></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-links">
+        <li><a href="index.html" class="mobile-link">Inicio</a></li>
+        <li><a href="index.html#sobre-mi" class="mobile-link">Sobre mí</a></li>
+        <li class="mobile-link-group">
+          <span class="mobile-link-label">Tratamientos</span>
+          <ul class="mobile-sub">
+            <li><a href="faciales.html" class="mobile-sublink">Faciales</a></li>
+            <li><a href="capilares.html" class="mobile-sublink">Capilares</a></li>
+            <li><a href="corporales.html" class="mobile-sublink">Corporales</a></li>
+          </ul>
+        </li>
+        <li><a href="blog.html" class="mobile-link active-page">Blog</a></li>
+        <li><a href="index.html#contacto" class="mobile-link">Contacto</a></li>
+        <li><a href="https://calendly.com/draeugeniarozados/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-mobile">Agendar cita</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Navegación">
+        <a href="index.html">Inicio</a>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
+        <span>Blog</span>
+      </nav>
+      <p class="section-eyebrow">Educación estética</p>
+      <h1 class="page-hero-title">Blog</h1>
+      <p class="page-hero-subtitle">Artículos sobre medicina estética y regenerativa escritos por la Dra. Eugenia Rozados para que tomes decisiones informadas sobre tus tratamientos.</p>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <div class="blog-layout">
+    <div class="container">
+      <div class="blog-inner">
+
+        <!-- MAIN CONTENT -->
+        <main>
+
+          <!-- POST DESTACADO -->
+          <div class="blog-featured fade-in">
+            <a href="#" class="blog-featured-card" aria-label="Leer: ¿Qué es el PDRN de salmón?">
+              <div class="blog-featured-img-wrap">
+                <img
+                  class="blog-featured-img"
+                  src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=800&q=80"
+                  alt="Tratamiento PDRN de salmón para regeneración facial"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-featured-body">
+                <p class="blog-featured-label">⭐ Artículo destacado · Facial</p>
+                <h2 class="blog-featured-title">¿Qué es el PDRN de salmón? El tratamiento de ADN que está revolucionando la estética</h2>
+                <p class="blog-featured-excerpt">El PDRN (ácido polinucleótido) de salmón es uno de los tratamientos más innovadores en medicina regenerativa. Activá los receptores A2A para estimular la regeneración celular, mejorar la textura de piel y tratar cicatrices de acné. Te explico todo lo que necesitás saber.</p>
+                <div class="blog-featured-meta">
+                  <time datetime="2026-04-01">1 de abril, 2026</time>
+                  <span>·</span>
+                  <span>5 min de lectura</span>
+                </div>
+                <div style="margin-top:20px">
+                  <span class="blog-read-link">
+                    Leer artículo
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                  </span>
+                </div>
+              </div>
+            </a>
+          </div>
+
+          <!-- GRID DE POSTS -->
+          <div class="blog-grid fade-in">
+
+            <!-- Post 2 -->
+            <a href="#" class="blog-card" aria-label="Leer: Botox preventivo">
+              <div class="blog-card-img-wrap">
+                <img
+                  class="blog-card-img"
+                  src="https://images.unsplash.com/photo-1552693673-1bf958298935?w=700&q=80"
+                  alt="Botox preventivo, consulta médica estética"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-body">
+                <span class="blog-card-cat">Facial</span>
+                <h2 class="blog-card-title">Botox preventivo: ¿a partir de qué edad conviene comenzar?</h2>
+                <p class="blog-card-excerpt">La toxina botulínica no es solo para quienes ya tienen arrugas marcadas. El botox preventivo desde los 28–30 años puede frenar la formación de líneas de expresión profundas. ¿Es para vos?</p>
+                <div class="blog-card-meta">
+                  <time datetime="2026-03-20">20 mar 2026</time>
+                  <span class="blog-read-link">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Post 3 -->
+            <a href="#" class="blog-card" aria-label="Leer: PRP capilar vs Exosomas">
+              <div class="blog-card-img-wrap">
+                <img
+                  class="blog-card-img"
+                  src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=80"
+                  alt="PRP capilar tratamiento de alopecia"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-body">
+                <span class="blog-card-cat">Capilar</span>
+                <h2 class="blog-card-title">PRP capilar vs. Exosomas: ¿cuál funciona mejor para la alopecia?</h2>
+                <p class="blog-card-excerpt">Dos de los tratamientos más efectivos para la caída del cabello. El PRP usa tu propia sangre; los exosomas son la tecnología más avanzada disponible. ¿Cuál es mejor según tu caso?</p>
+                <div class="blog-card-meta">
+                  <time datetime="2026-03-10">10 mar 2026</time>
+                  <span class="blog-read-link">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Post 4 -->
+            <a href="#" class="blog-card" aria-label="Leer: Armonización facial">
+              <div class="blog-card-img-wrap">
+                <img
+                  class="blog-card-img"
+                  src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=700&q=80"
+                  alt="Armonización facial con ácido hialurónico"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-body">
+                <span class="blog-card-cat">Facial</span>
+                <h2 class="blog-card-title">Armonización facial con ácido hialurónico: guía completa 2026</h2>
+                <p class="blog-card-excerpt">Ojeras, pómulos, surcos, labios, mentón y rinoplastia no quirúrgica. Todo lo que podés mejorar con ácido hialurónico, con resultados naturales y sin cirugía. Guía actualizada.</p>
+                <div class="blog-card-meta">
+                  <time datetime="2026-02-28">28 feb 2026</time>
+                  <span class="blog-read-link">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Post 5 -->
+            <a href="#" class="blog-card" aria-label="Leer: Mesoterapia corporal">
+              <div class="blog-card-img-wrap">
+                <img
+                  class="blog-card-img"
+                  src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=700&q=80"
+                  alt="Mesoterapia corporal para reducción de medidas"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-body">
+                <span class="blog-card-cat">Corporal</span>
+                <h2 class="blog-card-title">Mesoterapia corporal: todo lo que necesitás saber antes de tu primera sesión</h2>
+                <p class="blog-card-excerpt">¿Cuántas sesiones necesitás? ¿Duele? ¿Para qué zonas funciona? Respondemos todas las preguntas frecuentes sobre mesoterapia corporal para reducción de medidas y celulitis.</p>
+                <div class="blog-card-meta">
+                  <time datetime="2026-02-15">15 feb 2026</time>
+                  <span class="blog-read-link">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+            </a>
+
+            <!-- Post 6 -->
+            <a href="#" class="blog-card" aria-label="Leer: Bioestimuladores de colágeno">
+              <div class="blog-card-img-wrap">
+                <img
+                  class="blog-card-img"
+                  src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=700&q=80"
+                  alt="Bioestimuladores de colágeno tratamiento lifting"
+                  loading="lazy"
+                />
+              </div>
+              <div class="blog-card-body">
+                <span class="blog-card-cat">Facial</span>
+                <h2 class="blog-card-title">Bioestimuladores de colágeno: el lifting sin bisturí que ganó adeptas en Bolivia</h2>
+                <p class="blog-card-excerpt">Los bioestimuladores de colágeno logran un efecto lifting progresivo estimulando el colágeno propio del organismo. Sin cirugía, sin tiempo de recuperación. ¿Cómo funcionan y quién los necesita?</p>
+                <div class="blog-card-meta">
+                  <time datetime="2026-02-01">1 feb 2026</time>
+                  <span class="blog-read-link">Leer más <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>
+                </div>
+              </div>
+            </a>
+
+          </div><!-- /blog-grid -->
+        </main>
+
+        <!-- SIDEBAR -->
+        <aside class="blog-sidebar">
+
+          <!-- CTA widget -->
+          <div class="sidebar-widget sidebar-cta">
+            <h3 class="sidebar-widget-title">¿Lista para tu consulta?</h3>
+            <p>Primera sesión de PRP de regalo para pacientes nuevas. Sin apuro, sin presión.</p>
+            <a href="https://calendly.com/draeugeniarozados/30min" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width:100%; justify-content:center;">
+              Agendar turno
+            </a>
+          </div>
+
+          <!-- Artículos recientes -->
+          <div class="sidebar-widget">
+            <h3 class="sidebar-widget-title">Artículos recientes</h3>
+            <div class="sidebar-posts">
+              <a href="#" class="sidebar-post-link">
+                <span class="sidebar-post-cat">Facial</span>
+                <span class="sidebar-post-title">¿Qué es el PDRN de salmón?</span>
+                <span class="sidebar-post-date">1 abr 2026</span>
+              </a>
+              <a href="#" class="sidebar-post-link">
+                <span class="sidebar-post-cat">Facial</span>
+                <span class="sidebar-post-title">Botox preventivo: ¿cuándo empezar?</span>
+                <span class="sidebar-post-date">20 mar 2026</span>
+              </a>
+              <a href="#" class="sidebar-post-link">
+                <span class="sidebar-post-cat">Capilar</span>
+                <span class="sidebar-post-title">PRP vs. Exosomas capilares</span>
+                <span class="sidebar-post-date">10 mar 2026</span>
+              </a>
+              <a href="#" class="sidebar-post-link">
+                <span class="sidebar-post-cat">Facial</span>
+                <span class="sidebar-post-title">Armonización facial: guía 2026</span>
+                <span class="sidebar-post-date">28 feb 2026</span>
+              </a>
+              <a href="#" class="sidebar-post-link">
+                <span class="sidebar-post-cat">Corporal</span>
+                <span class="sidebar-post-title">Mesoterapia corporal: todo lo que necesitás saber</span>
+                <span class="sidebar-post-date">15 feb 2026</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Categorías / Tags -->
+          <div class="sidebar-widget">
+            <h3 class="sidebar-widget-title">Temas</h3>
+            <div class="sidebar-tags">
+              <a href="faciales.html" class="sidebar-tag">Faciales</a>
+              <a href="capilares.html" class="sidebar-tag">Capilares</a>
+              <a href="corporales.html" class="sidebar-tag">Corporales</a>
+              <a href="#" class="sidebar-tag">Botox</a>
+              <a href="#" class="sidebar-tag">PDRN de Salmón</a>
+              <a href="#" class="sidebar-tag">PRP</a>
+              <a href="#" class="sidebar-tag">Ácido Hialurónico</a>
+              <a href="#" class="sidebar-tag">Alopecia</a>
+              <a href="#" class="sidebar-tag">Mesoterapia</a>
+              <a href="#" class="sidebar-tag">Bioestimuladores</a>
+              <a href="#" class="sidebar-tag">Celulitis</a>
+              <a href="#" class="sidebar-tag">Armonización Facial</a>
+            </div>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="footer-monogram">ER</span>
+            <div><p class="footer-name">Dra. Eugenia Rozados</p><p class="footer-specialty">Medicina Estética y Regenerativa</p></div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="index.html" class="footer-link">Inicio</a>
+          <a href="faciales.html" class="footer-link">Faciales</a>
+          <a href="capilares.html" class="footer-link">Capilares</a>
+          <a href="corporales.html" class="footer-link">Corporales</a>
+          <a href="blog.html" class="footer-link">Blog</a>
+          <a href="index.html#contacto" class="footer-link">Contacto</a>
+        </div>
+        <p class="footer-copy">&copy; <span id="year"></span> Dra. Eugenia Rozados · Santa Cruz de la Sierra, Bolivia.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/59162656002" target="_blank" rel="noopener noreferrer" class="whatsapp-fab" aria-label="WhatsApp Dra. Eugenia Rozados">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+    <span class="whatsapp-tooltip">¡Escribinos!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
