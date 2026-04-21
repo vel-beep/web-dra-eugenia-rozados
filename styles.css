@@ -2301,3 +2301,20 @@ ul {
     max-width: 1320px;
   }
 }
+
+/* ============================================================
+   UTILIDADES — reemplazan inline styles para CSP estricto
+   ============================================================ */
+.blog-featured-read-wrap {
+  margin-top: 20px;
+}
+
+.btn--block {
+  width: 100%;
+  justify-content: center;
+}
+
+.section-eyebrow--centered {
+  text-align: center;
+  margin-bottom: 32px;
+}
